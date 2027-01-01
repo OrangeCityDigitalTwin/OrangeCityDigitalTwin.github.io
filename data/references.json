@@ -1,0 +1,373 @@
+{
+ "disclaimer": "This is a simulation for information and learning, not an official service of Maha Metro, the Nagpur Municipal Corporation or any other authority. Real facts are shown with their source and the date on which they were taken; they may have changed since. Train positions follow the open timetable minute by minute; traffic, people, crowding, tickets and nearly all building heights are simulated or estimated. Before travelling please check metrorailnagpur.com.",
+ "references": [
+  {
+   "id": "osm",
+   "title": "OpenStreetMap",
+   "publisher": "OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "ODbL 1.0",
+   "use": "Streets, water, parks, metro track, stations, landmarks, 63,000 building outlines",
+   "dataDate": "2027-01-01",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "osm-labels",
+   "title": "Names of places, shops, hospitals, schools, parks and sights",
+   "publisher": "OpenStreetMap contributors",
+   "url": "https://www.openstreetmap.org/copyright",
+   "licence": "ODbL 1.0",
+   "use": "2,179 name signs in the city; homes and doctors' rooms are left out",
+   "dataDate": "2027-01-01",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "overture",
+   "title": "Overture Maps, buildings, release 2026-12-16.0",
+   "publisher": "Overture Maps Foundation",
+   "url": "https://docs.overturemaps.org/attribution/",
+   "licence": "ODbL 1.0",
+   "use": "More building outlines from Google Open Buildings and Microsoft",
+   "dataDate": "2026-12-16",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "google-buildings",
+   "title": "Google Open Buildings",
+   "publisher": "Google",
+   "url": "https://sites.research.google/gr/open-buildings/",
+   "licence": "CC BY 4.0 (also ODbL 1.0)",
+   "use": "Building outlines, through Overture Maps",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "gtfs",
+   "title": "GTFS feed Nagpur Metro",
+   "publisher": "India Metro (reclaim.city)",
+   "url": "https://github.com/reclaimchennai/India_GTFS",
+   "licence": "ODbL",
+   "use": "Departure times and fares used by the trains in this city; not an official feed",
+   "dataDate": "2026-12-07",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "mm-profile",
+   "title": "Project profile",
+   "publisher": "Maha Metro, Nagpur Metro",
+   "url": "https://www.metrorailnagpur.com/nagpur-metro-project/project-profile",
+   "licence": "All rights reserved; single facts quoted, no content copied",
+   "use": "Length, stations, cost, train capacity, service hours",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "mm-ridership",
+   "title": "Ridership",
+   "publisher": "Maha Metro, Nagpur Metro",
+   "url": "https://www.metrorailnagpur.com/nagpur-metro-passenger-services/ridership",
+   "licence": "All rights reserved; single facts quoted, no content copied",
+   "use": "Passengers per year and month",
+   "dataDate": "2026-04",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "mm-timetable",
+   "title": "Timetable from 24 June 2024",
+   "publisher": "Maha Metro, Nagpur Metro",
+   "url": "https://www.metrorailnagpur.com/nagpur-metro-passenger-services/time-table",
+   "licence": "All rights reserved; link only",
+   "use": "Comparison with the open feed; please check the official timetable before travelling",
+   "dataDate": "2024-06-24",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "mm-fares",
+   "title": "Fare chart",
+   "publisher": "Maha Metro, Nagpur Metro",
+   "url": "https://www.metrorailnagpur.com/nagpur-metro-passenger-services/fare-chart",
+   "licence": "All rights reserved; link only",
+   "use": "Range of fares",
+   "dataDate": "2026-09-02",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "mm-annual",
+   "title": "Annual Report 2025-26",
+   "publisher": "Maha Metro",
+   "url": "https://www.metrorailnagpur.com/about-nagpur-metro/annual-report",
+   "licence": "All rights reserved; single facts quoted, no content copied",
+   "use": "Record day",
+   "dataDate": "2026-11-07",
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "wikipedia",
+   "title": "Nagpur Metro, Orange Line, Aqua Line",
+   "publisher": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nagpur_Metro",
+   "licence": "CC BY-SA 4.0",
+   "use": "Opening dates, Marathi names",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-deekshabhoomi",
+   "title": "Photo: Deekshabhoomi - panoramio",
+   "publisher": "Ganesh Dhamodkar, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Deekshabhoomi_-_panoramio.jpg",
+   "licence": "CC BY 3.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-nagpur-junction",
+   "title": "Photo: Nagpur Railway Station Stitch",
+   "publisher": "Ganesh Dhamodkar, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagpur_Railway_Station_Stitch.jpg",
+   "licence": "CC BY 3.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-nagpur-junction-night",
+   "title": "Photo: Nagpur Railway Station at night",
+   "publisher": "Ashish Agrawal/Pranav Chaturvedi/Jaimin Gorasia, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagpur_Railway_Station_at_night.jpg",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-nagpur-junction-gable",
+   "title": "Photo: Railway Station of Orange City",
+   "publisher": "Janhvi Ravindra Nimbarte, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Railway_Station_of_Orange_City.jpg",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-oranges",
+   "title": "Photo: Nagpur orange article",
+   "publisher": "Cherishsantosh, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagpur_orange_article.JPG",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-metro-viaduct",
+   "title": "Photo: Nagpur metro pillar A",
+   "publisher": "Coolshaurya, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagpur_metro_pillar_A.jpg",
+   "licence": "CC0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-metro-station-night",
+   "title": "Photo: Nagpur Railway Station 2",
+   "publisher": "Amitbalani, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Nagpur_Railway_Station_2.jpg",
+   "licence": "CC0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-metro-station-entrance",
+   "title": "Photo: Shankar Nagar Metro Station, Nagpur, India",
+   "publisher": "Amitbalani, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Shankar_Nagar_Metro_Station,_Nagpur,_India.jpg",
+   "licence": "CC0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-metro-name-sign",
+   "title": "Photo: Sitabuldi metro station",
+   "publisher": "Santosh4118, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Sitabuldi_metro_station.jpg",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-vidhan-bhavan",
+   "title": "Photo: Vidhan Bhavan (State Legislative Assembly) Nagpur - panoramio",
+   "publisher": "Ganesh Dhamodkar, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Vidhan_Bhavan_(State_Legislative_Assembly)_Nagpur_-_panoramio.jpg",
+   "licence": "CC BY 3.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-zero-mile-stone",
+   "title": "Photo: Zero mile nagpur",
+   "publisher": "Dr. Tarique Sani, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Zero_mile_nagpur.jpg",
+   "licence": "CC BY-SA 3.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-dragon-palace-front",
+   "title": "Photo: Dragon Palace Temple, Kamptee, India. - panoramio",
+   "publisher": "Kailash Mohankar, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Dragon_Palace_Temple,_Kamptee,_India._-_panoramio.jpg",
+   "licence": "CC BY 3.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-dragon-palace",
+   "title": "Photo: Dragon Palace Temple",
+   "publisher": "Dragonpalacetemple, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Dragon_Palace_Temple.jpg",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-futala-road",
+   "title": "Photo: Futala Lake, Nagpur 3",
+   "publisher": "Slyronit, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Futala_Lake,_Nagpur_3.jpg",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-futala-promenade",
+   "title": "Photo: Futala Lake, Nagpur 4",
+   "publisher": "Slyronit, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:Futala_Lake,_Nagpur_4.jpg",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  },
+  {
+   "id": "photo-swaminarayan-temple",
+   "title": "Photo: BAPS Swaminarayan Temple, Nagpur",
+   "publisher": "Vinayras, Wikimedia Commons",
+   "url": "https://commons.wikimedia.org/wiki/File:BAPS_Swaminarayan_Temple,_Nagpur.jpg",
+   "licence": "CC BY-SA 4.0",
+   "use": "Model for a 3D landmark; the photo itself is not shown in the city",
+   "dataDate": null,
+   "accessed": "2027-01-01"
+  }
+ ],
+ "facts": [
+  {
+   "id": "orange-length",
+   "label": "Orange Line, Automotive Square to Khapri",
+   "value": "19.658 km, 18 stations",
+   "ref": "mm-profile",
+   "asOf": "2027-01-01"
+  },
+  {
+   "id": "aqua-length",
+   "label": "Aqua Line, Prajapati Nagar to Lokmanya Nagar",
+   "value": "18.557 km, 20 stations",
+   "ref": "mm-profile",
+   "asOf": "2027-01-01",
+   "note": "Sitabuldi is a station of both lines"
+  },
+  {
+   "id": "cost",
+   "label": "Estimated completion cost of phase 1 with taxes",
+   "value": "₹9,279 crore",
+   "ref": "mm-profile",
+   "asOf": "2027-01-01"
+  },
+  {
+   "id": "capacity",
+   "label": "Passengers per train",
+   "value": "764",
+   "ref": "mm-profile",
+   "asOf": "2027-01-01"
+  },
+  {
+   "id": "hours",
+   "label": "Service hours",
+   "value": "6:00 to 22:00",
+   "ref": "mm-profile",
+   "asOf": "2027-01-01"
+  },
+  {
+   "id": "fares",
+   "label": "Single fare",
+   "value": "₹10 to ₹40",
+   "ref": "mm-fares",
+   "asOf": "2026-09-02"
+  },
+  {
+   "id": "ridership-2024",
+   "label": "Passengers in 2024",
+   "value": 30116501,
+   "ref": "mm-ridership",
+   "asOf": "2024-12",
+   "note": "Sum of the twelve monthly figures"
+  },
+  {
+   "id": "ridership-2025",
+   "label": "Passengers in 2025",
+   "value": 34962246,
+   "ref": "mm-ridership",
+   "asOf": "2025-12",
+   "note": "Sum of the twelve monthly figures"
+  },
+  {
+   "id": "ridership-latest",
+   "label": "Passengers in April 2026",
+   "value": 2932604,
+   "ref": "mm-ridership",
+   "asOf": "2026-04",
+   "note": "Latest month shown on 1 January 2027"
+  },
+  {
+   "id": "record-day",
+   "label": "Record day reported, Dussehra and Dhamma Chakra Pravartan Din 2025",
+   "value": 150599,
+   "ref": "mm-annual",
+   "asOf": "2025-10"
+  },
+  {
+   "id": "opening",
+   "label": "First passengers",
+   "value": "8 March 2019",
+   "ref": "wikipedia",
+   "asOf": "2027-01-01"
+  },
+  {
+   "id": "buildings",
+   "label": "Building outlines in this city model",
+   "value": 470952,
+   "ref": "overture",
+   "asOf": "2026-12-16",
+   "note": "Heights are estimated for nearly all of them"
+  },
+  {
+   "id": "labels",
+   "label": "Named places shown with signs",
+   "value": 2179,
+   "ref": "osm-labels",
+   "asOf": "2027-01-01"
+  }
+ ]
+}
